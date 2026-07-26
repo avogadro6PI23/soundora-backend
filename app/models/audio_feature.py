@@ -15,7 +15,11 @@ class AudioFeature(Base):
 
     song_id = Column(
         UUID(as_uuid=True),
-        ForeignKey("music.songs.id"),
+        ForeignKey(
+            "music.songs.id", 
+            ondelete="CASCADE", 
+            name="fk_audio_features_song"
+        ),
         nullable=False,
         unique=True,
     )

@@ -22,7 +22,7 @@ from app.services.song_service import (
 
 
 
-BASE_DIR = Path(__file__).resolve().parents[3]
+BASE_DIR = Path(__file__).resolve().parents[2]
 
 
 from app.utils.streaming import iter_file, CHUNK_SIZE
